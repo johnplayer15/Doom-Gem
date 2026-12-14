@@ -1,0 +1,6 @@
+{
+  "name": "DOOM: Hellscape Open World",
+  "description": "Open-world 3D tactical DOOM shooter featuring realistic PBR visuals, full weapon customization, drivable armored buggy, flyable AH-64 Apache attack helicopter, Safe House armory, upgradeable armor, and tiered demon bounties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
